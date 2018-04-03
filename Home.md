@@ -24,3 +24,16 @@ Add-Migration e Update-DataBase para criar nossa base de dados no Entity Framewo
 Mas não se preocupe como as migrations elas já estão integradas, basta seguir o link abaixo para criação da base de dados.
 
 ### [Migrations e DataBase](https://github.com/grynfox/EasyCRUD/wiki/Migrations-e-DataBase)
+
+# Funcionalidades do Front-End
+
+Para utilização inicial e visualização correta do projeto para iniciar devemos abrir o [Visual Code](https://code.visualstudio.com) e rodarmos o ng build.
+
+### [Iniciando o Front-End](https://github.com/grynfox/EasyCRUD/wiki/Ng-Build)
+
+### [Testando o Front-End direto pelo Visual Code](https://github.com/grynfox/EasyCRUD/wiki/Testes-Via-Ng-Serve)
+
+# Testando Funcionamento do projeto
+
+Chegando a este ponto entendemos que o projeto já esta devidamente configurado e pronto para ser testado completamente.
+
