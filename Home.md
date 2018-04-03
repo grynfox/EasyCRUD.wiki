@@ -13,3 +13,14 @@ Agora basta realizar o Clone do repositório conforme instruções abaixo.
 
 # Funcionalidades do Back-End
 ### Controllers
+Temos uma breve explicação de como as controllers disponíveis em nosso projeto irão funcionar.
+
+### [Controllers](https://github.com/grynfox/EasyCRUD/wiki/Controllers)
+
+### Migrations
+
+Nosso projeto integrasse com a utilização de banco de dados do SQL Express 2017 sendo assim utilizamos os comandos 
+Add-Migration e Update-DataBase para criar nossa base de dados no Entity Framework.
+Mas não se preocupe como as migrations elas já estão integradas, basta seguir o link abaixo para criação da base de dados.
+
+### [Migrations e DataBase](https://github.com/grynfox/EasyCRUD/wiki/Migrations-e-DataBase)
