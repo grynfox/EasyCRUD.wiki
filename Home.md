@@ -35,5 +35,6 @@ Para utilização inicial e visualização correta do projeto para iniciar devem
 
 # Testando Funcionamento do projeto
 
-Chegando a este ponto entendemos que o projeto já esta devidamente configurado e pronto para ser testado completamente.
+Chegando a este ponto entendemos que o projeto já esta devidamente configurado e pronto para ser testado completamente, basta ver o vídeo abaixo onde mostramos o funcionamento de algumas funções e do código de uma forma geral.
 
+`[Link](https://youtu.be/hYmoR9bhZY4)
